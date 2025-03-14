@@ -1,8 +1,8 @@
 import React from "react";
-import Navbar from "@/components/layout/Navbar";
-import ContactActions from "@/components/contact/ContactActions";
-import InterestOptions from "@/components/contact/InterestOptions";
-import ContactForm from "@/components/contact/ContactForm";
+import Navbar from "../components/layout/Navbar";
+import ContactActions from "../components/contact/ContactActions";
+import InterestOptions from "../components/contact/InterestOptions";
+import ContactForm from "../components/contact/ContactForm";
 
 const Index: React.FC = () => {
   return (
