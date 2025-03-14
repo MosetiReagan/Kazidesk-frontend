@@ -1,6 +1,7 @@
 import React from "react";
-import { Button } from "@/components/ui/Button";
-import { Header } from "@/components/layout/Header";
+
+import { Header } from "../layout/Header";
+import { Button } from "../ui/button";
 
 export function Hero() {
   return (

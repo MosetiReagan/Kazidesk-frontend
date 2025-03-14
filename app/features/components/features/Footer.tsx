@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 const Footer: React.FC = () => {
   return (
@@ -34,19 +34,19 @@ const Footer: React.FC = () => {
                 <div>
                   <div className="font-semibold">Company</div>
                   <nav className="w-full font-normal mt-[31px]">
-                    <Link to="/about" className="block">
+                    <Link href="/about" className="block">
                       about
                     </Link>
-                    <Link to="/products" className="block mt-2.5">
+                    <Link href="/products" className="block mt-2.5">
                       products
                     </Link>
-                    <Link to="/services" className="block mt-2.5">
+                    <Link href="/services" className="block mt-2.5">
                       services
                     </Link>
-                    <Link to="/projects" className="block mt-2.5">
+                    <Link href="/projects" className="block mt-2.5">
                       projects
                     </Link>
-                    <Link to="/newsroom" className="block mt-2.5">
+                    <Link href="/newsroom" className="block mt-2.5">
                       newsroom
                     </Link>
                   </nav>
@@ -56,16 +56,16 @@ const Footer: React.FC = () => {
                 <div>
                   <div className="font-semibold">Services</div>
                   <nav className="w-full font-normal mt-[31px]">
-                    <Link to="/services" className="block">
+                    <Link href="/services" className="block">
                       our services
                     </Link>
-                    <Link to="/projects" className="block mt-2.5">
+                    <Link href="/projects" className="block mt-2.5">
                       projects
                     </Link>
-                    <Link to="/consultation" className="block mt-2.5">
+                    <Link href="/consultation" className="block mt-2.5">
                       consultation
                     </Link>
-                    <Link to="/request-service" className="block mt-2.5">
+                    <Link href="/request-service" className="block mt-2.5">
                       request a service
                     </Link>
                   </nav>
@@ -77,16 +77,16 @@ const Footer: React.FC = () => {
                 <div>
                   <div className="font-semibold">legal & compliance</div>
                   <nav className="w-full font-normal mt-[31px]">
-                    <Link to="/privacy" className="block">
+                    <Link href="/privacy" className="block">
                       privacy policy
                     </Link>
-                    <Link to="/terms" className="block mt-2.5">
+                    <Link href="/terms" className="block mt-2.5">
                       terms & conditions
                     </Link>
-                    <Link to="/cookies" className="block mt-2.5">
+                    <Link href="/cookies" className="block mt-2.5">
                       cookies policy
                     </Link>
-                    <Link to="/certifications" className="block mt-2.5">
+                    <Link href="/certifications" className="block mt-2.5">
                       certifications
                     </Link>
                   </nav>
@@ -96,16 +96,16 @@ const Footer: React.FC = () => {
                 <div>
                   <div className="font-semibold">Resources & Insights</div>
                   <nav className="flex w-full flex-col items-stretch font-normal mt-[31px]">
-                    <Link to="/investors" className="block">
+                    <Link href="/investors" className="block">
                       Investors
                     </Link>
-                    <Link to="/partnership" className="text-center mt-2.5">
+                    <Link href="/partnership" className="text-center mt-2.5">
                       partnership opportunities
                     </Link>
-                    <Link to="/quote" className="block mt-2.5">
+                    <Link href="/quote" className="block mt-2.5">
                       request a quote
                     </Link>
-                    <Link to="/projects" className="block mt-2.5">
+                    <Link href="/projects" className="block mt-2.5">
                       projects
                     </Link>
                   </nav>
@@ -116,13 +116,13 @@ const Footer: React.FC = () => {
         </div>
         <div className="flex w-full items-center gap-[40px_62px] flex-wrap mt-[125px] max-md:max-w-full max-md:mt-10">
           <Link
-            to="/privacy"
+            href="/privacy"
             className="self-stretch gap-2.5 text-xl text-white font-medium text-center leading-[1.2] my-auto p-2.5"
           >
             Privacy Policy
           </Link>
           <Link
-            to="/terms"
+            href="/terms"
             className="self-stretch gap-2.5 text-xl text-white font-medium text-center leading-[1.2] my-auto p-2.5"
           >
             Terms & Conditions

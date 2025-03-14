@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 const Header: React.FC = () => {
   return (
@@ -15,31 +15,31 @@ const Header: React.FC = () => {
       <nav className="self-stretch flex min-w-60 gap-[40px_74px] text-base leading-[1.2] flex-wrap my-auto max-md:max-w-full">
         <div className="flex min-w-60 items-center gap-6 text-white flex-wrap max-md:max-w-full">
           <Link
-            to="/"
+            href="/"
             className="self-stretch gap-2.5 whitespace-nowrap my-auto p-2.5"
           >
             Home
           </Link>
           <Link
-            to="/features"
+            href="/features"
             className="self-stretch gap-2.5 font-semibold whitespace-nowrap my-auto p-2.5"
           >
             Features
           </Link>
           <Link
-            to="/pricing"
+            href="/pricing"
             className="self-stretch gap-2.5 whitespace-nowrap my-auto p-2.5"
           >
             Pricing
           </Link>
           <Link
-            to="/newsroom"
+            href="/newsroom"
             className="self-stretch gap-2.5 whitespace-nowrap my-auto p-2.5"
           >
             Newsroom
           </Link>
           <Link
-            to="/contact"
+            href="/contact"
             className="self-stretch gap-2.5 text-white my-auto p-2.5"
           >
             Contact us

@@ -1,5 +1,6 @@
 import React from "react";
-import { TestimonialCard } from "@/components/ui/TestimonialCard";
+import { TestimonialCard } from "../ui/TestimonialCard";
+
 
 export function TestimonialSection() {
   return (

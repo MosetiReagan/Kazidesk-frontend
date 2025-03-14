@@ -1,9 +1,9 @@
 import React from "react";
-import { Hero } from "@/components/home/Hero";
-import { FeatureSection } from "@/components/home/FeatureSection";
-import { TestimonialSection } from "@/components/home/TestimonialSection";
-import { CallToAction } from "@/components/home/CallToAction";
-import { Footer } from "@/components/layout/Footer";
+import { Hero } from "../components/home/Hero";
+import { FeatureSection } from "../components/home/FeatureSection";
+import { TestimonialSection } from "../components/home/TestimonialSection";
+import { CallToAction } from "../components/home/CallToAction";
+import { Footer } from "../components/layout/Footer";
 
 const Index = () => {
   return (
