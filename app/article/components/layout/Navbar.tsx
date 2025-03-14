@@ -1,53 +1,61 @@
 import React from "react";
-import Logo from "../ui/Logo";
+import Link from "next/link";
 
-import { cn } from "../../lib/utils";
-import { Button } from "@/components/ui/button";
-
-
-interface NavItemProps {
-  children: React.ReactNode;
-  active?: boolean;
-}
-
-const NavItem: React.FC<NavItemProps> = ({ children, active = false }) => {
+const Header: React.FC = () => {
   return (
-    <div
-      className={cn(
-        "self-stretch gap-2.5 whitespace-nowrap my-auto p-2.5",
-        active && "font-semibold",
-      )}
-    >
-      {children}
-    </div>
-  );
-};
-
-export const Navbar: React.FC = () => {
-  return (
-    <div className="justify-between items-center self-stretch bg-[#4F1919] flex w-full gap-[40px_100px] font-normal flex-wrap px-[22px] py-[15px] rounded-[35px] max-md:max-w-full max-md:px-5">
-      <Logo className="self-stretch flex items-stretch gap-2 text-xl text-white whitespace-nowrap text-center leading-[1.1] w-[119px] my-auto" />
-
-      <div className="self-stretch flex min-w-60 gap-[40px_74px] text-base leading-[1.2] flex-wrap my-auto max-md:max-w-full">
-        <nav className="flex min-w-60 items-center gap-6 text-white flex-wrap max-md:max-w-full">
-          <NavItem>Home</NavItem>
-          <NavItem>Features</NavItem>
-          <NavItem>Pricing</NavItem>
-          <NavItem active>Newsroom</NavItem>
-          <NavItem>Contact us</NavItem>
-        </nav>
-
-        <div className="flex min-w-60 items-center gap-[30px]">
-          <Button variant="outline" className="min-h-10 w-[182px]">
-            Login
-          </Button>
-          <Button variant="primary" className="min-h-10 w-[182px]">
-            Get Started
-          </Button>
-        </div>
+    <header className="bg-[rgba(179,68,61,1)] self-stretch flex w-full items-center gap-[40px_100px] font-normal justify-between flex-wrap px-[22px] py-[15px] rounded-[35px] max-md:max-w-full max-md:px-5">
+      <div className="self-stretch flex items-stretch gap-2 text-xl text-white whitespace-nowrap text-center leading-[1.1] w-[119px] my-auto">
+        <img
+          src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/185c2b5e0d82b8a3a582c190771a5734e903da95adb55c73798fed822c521620?placeholderIfAbsent=true"
+          alt="KaziDesk Logo"
+          className="aspect-[1] object-contain w-[25px] shrink-0"
+        />
+        <span>Kazidesk</span>
       </div>
-    </div>
+      <nav className="self-stretch flex min-w-60 gap-[40px_74px] text-base leading-[1.2] flex-wrap my-auto max-md:max-w-full">
+        <div className="flex min-w-60 items-center gap-6 text-white flex-wrap max-md:max-w-full">
+          <Link
+            href="/"
+            className="self-stretch gap-2.5 whitespace-nowrap my-auto p-2.5"
+          >
+            Home
+          </Link>
+          <Link
+            href="/features"
+            className="self-stretch gap-2.5 font-semibold whitespace-nowrap my-auto p-2.5"
+          >
+            Features
+          </Link>
+          <Link
+            href="/pricing"
+            className="self-stretch gap-2.5 whitespace-nowrap my-auto p-2.5"
+          >
+            Pricing
+          </Link>
+          <Link
+            href="/newsroom"
+            className="self-stretch gap-2.5 whitespace-nowrap my-auto p-2.5"
+          >
+            Newsroom
+          </Link>
+          <Link
+            href="/contact"
+            className="self-stretch gap-2.5 text-white my-auto p-2.5"
+          >
+            Contact us
+          </Link>
+        </div>
+        <div className="flex min-w-60 items-center gap-[30px]">
+          <button className="self-stretch border min-h-10 gap-2.5 text-white whitespace-nowrap w-[182px] my-auto px-2.5 py-[11px] rounded-[50px] border-white border-solid">
+            Login
+          </button>
+          <button className="self-stretch bg-white min-h-10 gap-2.5 text-[rgba(179,68,61,1)] w-[182px] my-auto px-2.5 py-[11px] rounded-[50px]">
+            Get Started
+          </button>
+        </div>
+      </nav>
+    </header>
   );
 };
 
-export default Navbar;
+export default Header;
