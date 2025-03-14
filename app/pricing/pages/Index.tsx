@@ -1,9 +1,9 @@
 
 import React from "react";
-import Header from "@/components/layout/Header";
-import Hero from "@/components/pricing/Hero";
-import PricingPlans from "@/components/pricing/PricingPlans";
-import Footer from "@/components/layout/Footer";
+import Header from "../components/layout/Header";
+import Hero from "../components/pricing/Hero";
+import PricingPlans from "../components/pricing/PricingPlans";
+import Footer from "../components/layout/Footer";
 
 const Index: React.FC = () => {
   return (

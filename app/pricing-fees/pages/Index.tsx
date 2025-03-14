@@ -1,4 +1,4 @@
-import PricingFees from "@/components/pricing/PricingFees";
+import PricingFees from "../components/pricing/PricingFees";
 
 const Index = () => {
   return <PricingFees />;
