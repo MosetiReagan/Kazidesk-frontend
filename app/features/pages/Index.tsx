@@ -1,5 +1,5 @@
 import React from "react";
-import Features from "@/components/features";
+import Features from "../components/features";
 
 const Index: React.FC = () => {
   return <Features />;
