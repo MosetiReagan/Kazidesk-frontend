@@ -1,9 +1,9 @@
 import React from "react";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
-import ArticleHeader from "@/components/article/ArticleHeader";
-import ArticleImage from "@/components/article/ArticleImage";
-import ArticleContent from "@/components/article/ArticleContent";
+import Navbar from "../components/layout/Navbar";
+import Footer from "../components/layout/Footer";
+import ArticleHeader from "../components/article/ArticleHeader";
+import ArticleImage from "../components/article/ArticleImage";
+import ArticleContent from "../components/article/ArticleContent";
 
 const Index = () => {
   return (

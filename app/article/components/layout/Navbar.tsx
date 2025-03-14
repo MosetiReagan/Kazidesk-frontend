@@ -1,7 +1,9 @@
 import React from "react";
-import Logo from "@/components/ui/Logo";
-import Button from "@/components/ui/Button";
-import { cn } from "@/lib/utils";
+import Logo from "../ui/Logo";
+
+import { cn } from "../../lib/utils";
+import { Button } from "@/components/ui/button";
+
 
 interface NavItemProps {
   children: React.ReactNode;
