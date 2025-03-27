@@ -6,7 +6,7 @@ const Header: React.FC = () => {
     <header className="bg-[rgba(179,68,61,1)] self-stretch flex w-full items-center gap-[40px_100px] font-normal justify-between flex-wrap px-[22px] py-[15px] rounded-[35px] max-md:max-w-full max-md:px-5">
       <div className="self-stretch flex items-stretch gap-2 text-xl text-white whitespace-nowrap text-center leading-[1.1] w-[119px] my-auto">
         <img
-          src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/185c2b5e0d82b8a3a582c190771a5734e903da95adb55c73798fed822c521620?placeholderIfAbsent=true"
+          src="/auth/icons/logo.png"
           alt="KaziDesk Logo"
           className="aspect-[1] object-contain w-[25px] shrink-0"
         />

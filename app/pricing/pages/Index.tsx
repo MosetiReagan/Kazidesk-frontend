@@ -1,9 +1,11 @@
 
 import React from "react";
-import Header from "../components/layout/Header";
+
 import Hero from "../components/pricing/Hero";
 import PricingPlans from "../components/pricing/PricingPlans";
 import Footer from "../components/layout/Footer";
+import AppFooter from "@/components/shared/AppFooter";
+import Header from "@/components/shared/AppHeader";
 
 const Index: React.FC = () => {
   return (
@@ -13,7 +15,7 @@ const Index: React.FC = () => {
         <Hero />
         <PricingPlans />
       </div>
-      <Footer />
+      <AppFooter />
     </div>
   );
 };

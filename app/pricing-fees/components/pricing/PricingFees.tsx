@@ -1,12 +1,13 @@
 import React from "react";
-import Header from "./Header";
+
 import HeroSection from "./HeroSection";
 import PricingSection from "./PricingSection";
+import AppHeader from "@/components/shared/AppHeader";
 
 const PricingFees: React.FC = () => {
   return (
     <div className="bg-[rgba(79,25,25,1)] flex flex-col overflow-hidden items-center pt-[42px]">
-      <Header />
+    <AppHeader/>
       <HeroSection />
       <PricingSection />
     </div>

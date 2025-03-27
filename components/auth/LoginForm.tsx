@@ -2,6 +2,7 @@ import { useState } from "react";
 import { EmailInput } from "./EmailInput";
 import { PasswordInput } from "./PasswordInput";
 import { useRouter } from "next/navigation";
+import ForgotPasswordForm from "./ForgotPasswordForm";
 
 export const LoginForm = () => {
   const [email, setEmail] = useState("");
@@ -56,8 +57,7 @@ export const LoginForm = () => {
       setPassword("");
       setErrors({});
       
-      // Navigate to dashboard or home page after successful login
-      // router.push("/dashboard");
+      
     } catch (error) {
       console.error("Login failed:", error);
       setErrors({ password: "Invalid email or password" });
@@ -69,12 +69,15 @@ export const LoginForm = () => {
   const handleSignUp = () => {
     router.push("/sign-up");
   };
-
+  const [show,setShow]=useState(false)
   const handleForgotPassword = () => {
-    router.push("/forgot-password");
+    // router.push("/forgot-password");
+    setShow(true)
   };
-
+  
   return (
+    <>
+    {show &&<ForgotPasswordForm onClose={()=>setShow(false)}/>}
     <form
       onSubmit={handleSubmit}
       className="flex w-full flex-col items-stretch max-md:max-w-full"
@@ -132,5 +135,6 @@ export const LoginForm = () => {
         {isSubmitting ? "Signing In..." : "Log In"}
       </button>
     </form>
+    </>
   );
 };

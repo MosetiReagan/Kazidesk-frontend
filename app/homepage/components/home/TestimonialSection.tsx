@@ -6,11 +6,12 @@ export function TestimonialSection() {
   return (
     <section className="flex flex-col relative min-h-[1024px] w-full overflow-hidden items-center text-lg pt-[69px] pb-[31px] px-20 max-md:max-w-full max-md:px-5">
       <img
-        src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/69e6bca1f0bea31a698d98ec9a8bc399f365ea69c9cd9ab1905189f48ff1a154?placeholderIfAbsent=true"
+      
+        src="/auth/homepage/Testimonials.jpg"  
         alt="Testimonial Background"
         className="absolute h-full w-full object-cover inset-0"
       />
-      <div className="relative flex w-[715px] max-w-full flex-col items-stretch">
+      {/* <div className="relative flex w-[715px] max-w-full flex-col items-stretch">
         <h2 className="text-white text-[64px] font-normal leading-[1.2] mx-[58px] max-md:max-w-full max-md:text-[40px] max-md:mr-2.5">
           Hear it <span style={{ color: "rgba(179,68,61,1)" }}>from</span> our{" "}
           <span style={{ color: "rgba(179,68,61,1)" }}>clients</span>
@@ -55,7 +56,7 @@ export function TestimonialSection() {
           bgColor="rgba(0,49,203,1)"
           className="self-center mt-[-141px] w-[617px] max-w-full"
         />
-      </div>
+      </div> */}
     </section>
   );
 }

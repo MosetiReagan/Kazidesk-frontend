@@ -6,8 +6,8 @@ import PricingColumn from "./PricingColumn";
 const PricingTable: React.FC = () => {
   return (
     <div className="self-stretch mb-[-21px] mt-[137px] max-md:max-w-full max-md:mt-10 max-md:mb-2.5">
-      <div className="gap-5 flex max-md:flex-col max-md:items-stretch">
-        <div className="w-3/12 max-md:w-full max-md:ml-0">
+      <div className="gap-5  flex max-md:flex-col max-md:items-stretch">
+        <div className="w-3/12 max-md:w-full  max-md:ml-0">
           <FeaturesList />
         </div>
 

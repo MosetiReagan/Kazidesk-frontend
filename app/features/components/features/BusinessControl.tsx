@@ -5,7 +5,7 @@ const BusinessControl: React.FC = () => {
   return (
     <section className="items-center bg-white flex w-full flex-col overflow-hidden px-20 py-[162px] max-md:max-w-full max-md:px-5 max-md:py-[100px]">
       <FeatureCard
-        imageSrc="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/1e21aa5294582c00264baeecda9d7682c51ad2196b2945191f45a577bec1524d?placeholderIfAbsent=true"
+        imageSrc="/auth/features/man.jpg" 
         title="Total control of your Business"
         description="Freeze, unfreeze both your physical and virtual cards anytime. Your transactions are safe and under your control."
         className="w-[338px] max-w-full"
@@ -15,7 +15,7 @@ const BusinessControl: React.FC = () => {
         <div className="gap-5 flex max-md:flex-col max-md:items-stretch">
           <div className="w-[33%] max-md:w-full max-md:ml-0">
             <FeatureCard
-              imageSrc="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/4ca64759f482ed59c53501f6ed0d2afeef7453cb29a40bc51508b8b78795918a?placeholderIfAbsent=true"
+              imageSrc="/auth/features/managing.jpg" 
               title="Total control of your Business"
               description="Freeze, unfreeze both your physical and virtual cards anytime. Your transactions are safe and under your control."
               className="grow w-full mt-[123px] max-md:mt-10"
@@ -23,7 +23,7 @@ const BusinessControl: React.FC = () => {
           </div>
           <div className="w-[67%] ml-5 max-md:w-full max-md:ml-0">
             <div className="flex w-full flex-col items-stretch font-normal text-center justify-center max-md:max-w-full">
-              <h2 className="text-[#4f1919] text-[64px] leading-[1.2] max-md:max-w-full max-md:text-[40px]">
+              <h2 className="text-[#4f1919] text-[64px] title-font leading-[1.2] max-md:max-w-full max-md:text-[40px]">
                 Uniquely for{" "}
                 <span className="text-[rgba(179,68,61,1)]">Your Business</span>
               </h2>

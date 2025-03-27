@@ -5,7 +5,7 @@ const Header: React.FC = () => {
     <div className="bg-[rgba(179,68,61,1)] flex w-full max-w-[1300px] items-center gap-[40px_100px] font-normal justify-between flex-wrap px-[22px] py-[15px] rounded-[35px] max-md:max-w-full max-md:px-5">
       <div className="self-stretch flex items-stretch gap-2 text-xl text-white whitespace-nowrap text-center leading-[1.1] w-[119px] my-auto">
         <img
-          src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/49220a39e4289c8ec1ddf71ac559335bfecbe2f91f8b52cf541d588e81728829?placeholderIfAbsent=true"
+           src="/auth/icons/logo.png"
           className="aspect-[1] object-contain w-[25px] shrink-0"
           alt="Kazidesk logo"
         />
@@ -31,6 +31,14 @@ const Header: React.FC = () => {
           >
             Pricing
           </a>
+          <a
+            href="#"
+            className="self-stretch gap-2.5 font-semibold whitespace-nowrap my-auto p-2.5"
+          >
+            Pricing-fees
+          </a>
+          
+          
           <a
             href="#"
             className="self-stretch gap-2.5 whitespace-nowrap my-auto p-2.5"

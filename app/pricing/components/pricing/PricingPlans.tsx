@@ -37,7 +37,7 @@ const PricingPlans: React.FC = () => {
   ];
 
   return (
-    <div className="bg-white self-stretch flex w-full flex-col mt-[164px] pt-[79px] pb-[227px] px-20 rounded-[0px_0px_0px_461.5px] max-md:max-w-full max-md:mt-10 max-md:pb-[100px] max-md:px-5">
+    <div className="bg-white self-stretch flex w-full flex-col mt-[164px] pt-[79px] pb-[227px] px-20 rounded-[0px_461.5px_0px_0px] max-md:max-w-full max-md:mt-10 max-md:pb-[100px] max-md:px-5">
       <h2 className="text-[#4F1919] text-[40px] font-normal leading-[1.2] ml-[11px] max-md:ml-2.5">
         Affordable Pricing
       </h2>

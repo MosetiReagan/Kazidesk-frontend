@@ -5,7 +5,7 @@ const Navbar: React.FC = () => {
     <div className="justify-between items-center bg-[#4F1919] self-stretch flex min-h-[70px] w-full max-w-[1300px] gap-[40px_100px] font-normal flex-wrap px-[22px] py-[15px] rounded-[35px] max-md:max-w-full max-md:px-5">
       <div className="self-stretch flex items-stretch gap-2 text-xl text-white whitespace-nowrap text-center leading-[1.1] w-[119px] my-auto">
         <img
-          src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/f172796a3b4479adf03685177fd9eb044b92edb1284068f4da9d4c5abc51d960?placeholderIfAbsent=true"
+            src="/auth/icons/logo.PNG"
           alt="Kazidesk Logo"
           className="aspect-[1] object-contain w-[25px] shrink-0"
         />

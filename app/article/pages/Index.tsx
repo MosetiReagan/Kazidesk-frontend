@@ -4,12 +4,15 @@ import Footer from "../components/layout/Footer";
 import ArticleHeader from "../components/article/ArticleHeader";
 import ArticleImage from "../components/article/ArticleImage";
 import ArticleContent from "../components/article/ArticleContent";
+import Header from "@/components/shared/AppHeader";
+import AppFooter from "@/components/shared/AppFooter";
 
 const Index = () => {
   return (
     <div className="min-h-screen flex flex-col">
       <main className="justify-center items-center bg-white flex w-full flex-col overflow-hidden px-[70px] py-[42px] max-md:max-w-full max-md:px-5">
-        <Navbar />
+        {/* <Navbar /> */}
+        <Header></Header>
 
         <ArticleHeader
           title="Kazidesk has been recognized by the Financial Times as the fastest growing enterprise software in sub-saharan Africa"
@@ -18,9 +21,9 @@ const Index = () => {
 
         <div className="w-full mt-[70px] max-md:max-w-full max-md:mt-10">
           <ArticleImage
-            src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/002d8477076fa8b603213e51c85da732d71eb67a6f8bd903d054adef7bbe8190?placeholderIfAbsent=true"
+            src="/auth/article/article.jpg"
+  
             alt="Financial Times recognition"
-            caption="Financial times recognizes Kazidesk as one of the fastest growing enterprise software in sub-saharan Africa"
           />
 
           <ArticleContent
@@ -78,7 +81,7 @@ const Index = () => {
         </div>
       </main>
 
-      <Footer />
+      <AppFooter />
     </div>
   );
 };

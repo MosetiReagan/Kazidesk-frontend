@@ -18,7 +18,7 @@ export default function SignUpPage() {
           <div className="w-6/12 ml-5 max-md:w-full max-md:ml-0">
             <div className="relative min-h-[898px] w-full rounded-[30px] overflow-hidden max-md:max-w-full max-md:mt-10">
               <img
-                src="https://cdn.builder.io/api/v1/image/assets/efb93a45c5944fcdab4c3bbaabfb7cfc/de66ac1c74f0da57616d4aa6d6135cceddd78ba0dbce64014b87f19142c7e81f?placeholderIfAbsent=true"
+                 src="/auth/sign-up.JPG"
                 alt="Background"
                 className="absolute h-full w-full object-cover inset-0"
               />

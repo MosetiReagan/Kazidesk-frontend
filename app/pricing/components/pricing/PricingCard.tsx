@@ -13,7 +13,7 @@ const PricingCard: React.FC<PricingCardProps> = ({
   borderColor,
   priceColor,
 }) => {
-  // Format price to have two decimal places
+  
   const formattedPrice = price.toFixed(2);
   const [dollars, cents] = formattedPrice.split(".");
 
@@ -48,7 +48,7 @@ const PricingCard: React.FC<PricingCardProps> = ({
           </div>
         </div>
       </div>
-      <div className="self-stretch bg-[#B3443D] w-full gap-2.5 text-xl text-white font-semibold uppercase leading-[1.4] mt-[45px] px-[30px] py-5 rounded-[5px] max-md:mt-10 max-md:px-5">
+      <div className="self-stretch title-font bg-[#B3443D] w-full gap-2.5 text-xl text-white font-semibold uppercase leading-[1.4] mt-[45px] px-[30px] py-5 rounded-[5px] max-md:mt-10 max-md:px-5">
         What you Get
       </div>
     </div>

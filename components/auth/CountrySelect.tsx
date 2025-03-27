@@ -11,17 +11,20 @@ const countries = [
   {
     code: "KE",
     name: "Kenya",
-    flag: "https://cdn.builder.io/api/v1/image/assets/efb93a45c5944fcdab4c3bbaabfb7cfc/f361ce457a8a771fc477864817a2dafd86a1943e32ee71c8bd5a859fda7159f7?placeholderIfAbsent=true",
+    flag:"/auth/kenya.png"
+
   },
   {
     code: "US",
     name: "United States",
-    flag: "https://cdn.builder.io/api/v1/image/assets/efb93a45c5944fcdab4c3bbaabfb7cfc/f361ce457a8a771fc477864817a2dafd86a1943e32ee71c8bd5a859fda7159f7?placeholderIfAbsent=true",
+    flag:"/auth/USA.png"
+
   },
   {
     code: "GB",
     name: "United Kingdom",
-    flag: "https://cdn.builder.io/api/v1/image/assets/efb93a45c5944fcdab4c3bbaabfb7cfc/f361ce457a8a771fc477864817a2dafd86a1943e32ee71c8bd5a859fda7159f7?placeholderIfAbsent=true",
+    flag:"/auth/united-kingdom.png"
+
   },
 ];
 

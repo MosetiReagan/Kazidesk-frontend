@@ -3,7 +3,7 @@ import { useEffect } from "react";
 
 const NotFound = () => {
   useEffect(() => {
-    // Get the current path from window.location instead of react-router
+    
     const pathname = window.location.pathname;
     console.error(
       "404 Error: User attempted to access non-existent route:",

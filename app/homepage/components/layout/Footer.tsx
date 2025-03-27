@@ -1,26 +1,27 @@
 import React from "react";
 import Link from "next/link";
 
-export function Footer() {
+const AppFooter: React.FC = () => {
   return (
     <footer className="bg-[#4F1919] flex min-h-[791px] w-full flex-col overflow-hidden px-16 py-11 max-md:max-w-full max-md:px-5">
       <div className="flex min-h-[43px] gap-2.5 py-2.5 max-md:max-w-full" />
-      <div className="flex w-[1254px] max-w-full flex-col items-stretch justify-center mt-[95px] max-md:mt-10">
-        <div className="self-center flex items-center text-white flex-wrap max-md:max-w-full">
-          <div className="self-stretch min-w-60 font-normal w-[361px] my-auto">
-            <div className="flex w-[167px] max-w-full flex-col text-[40px] whitespace-nowrap text-center leading-[1.1]">
+      <div className="grid gap-2 auto-rows-max justify-center place-items-center w-[95%]  px-5 max-w-full  mt-[95px] max-md:mt-10">
+        <div className="justify-between flex  text-white flex-wrap max-md:max-w-full">
+          <div className="self-stretch min-w-60 font-normal w-[25%] my-auto">
+            <div className="flex  max-w-full flex-col text-[40px] whitespace-nowrap text-center leading-[1.1]">
               <div className="w-full max-w-[211px]">
                 <div className="flex gap-3">
                   <img
-                    src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/e3eb4e4beec0be1a2cd8774af63ca02b0af4c0c15ba4138bd94509f8a281818b?placeholderIfAbsent=true"
-                    alt="Kazidesk Logo"
+                   src="/auth/icons/logo.png"
+
+                    alt="KaziDesk Logo"
                     className="aspect-[1] object-contain w-10 shrink-0"
                   />
                   <div>Kazidesk</div>
                 </div>
               </div>
             </div>
-            <div className="self-stretch flex-1 shrink basis-[0%] w-full gap-2.5 text-xl leading-6 p-2.5">
+            <div className="self-stretch flex-1 shrink basis-[0%] w-full gap-2.5  leading-6 p-2.5">
               At KaziDesk, we don't just organize tasks—we unlock productivity.
               With simplicity, collaboration, and efficiency at our core, we
               deliver a workspace solution that streamlines workflows, connects
@@ -28,9 +29,9 @@ export function Footer() {
               everyone
             </div>
           </div>
-          <div className="self-stretch flex min-w-60 gap-[40px_95px] text-base leading-[1.2] flex-wrap my-auto max-md:max-w-full">
-            <div className="w-[193px]">
-              <div className="max-w-full w-[193px] whitespace-nowrap">
+          <div className=" flex  w-max gap-[40px_95px] text-base leading-[1.2] flex-wrap my-auto max-md:max-w-full">
+            <div className="grid auto-rows-max gap-2">
+              <div className="max-w-full  whitespace-nowrap">
                 <div>
                   <div className="font-semibold">Company</div>
                   <nav className="w-full font-normal mt-[31px]">
@@ -114,49 +115,60 @@ export function Footer() {
             </div>
           </div>
         </div>
-        <div className="flex w-full items-center gap-[40px_62px] flex-wrap mt-[125px] max-md:max-w-full max-md:mt-10">
+        <div className="flex w-full justify-between items-center gap-2 flex-wrap mt-[125px] max-md:max-w-full max-md:mt-10">
+         
+
           <Link
             href="/privacy"
-            className="self-stretch gap-2.5 text-xl text-white font-medium text-center leading-[1.2] my-auto p-2.5"
+            className="self-stretch gap-2.5 text-white  text-center leading-[1.2] my-auto p-2.5"
           >
             Privacy Policy
           </Link>
           <Link
             href="/terms"
-            className="self-stretch gap-2.5 text-xl text-white font-medium text-center leading-[1.2] my-auto p-2.5"
+            className="self-stretch gap-2.5  text-white  text-center leading-[1.2] my-auto p-2.5"
           >
             Terms & Conditions
           </Link>
-          <div className="self-stretch min-w-60 gap-2.5 text-xl text-white font-medium text-center leading-[1.2] my-auto p-2.5">
+          <div className="self-stretch min-w-60 gap-2.5  text-white  text-center leading-[1.2] my-auto p-2.5">
             © 2025 KaziDesk, Inc. All rights reserved.
           </div>
-          <div className="self-stretch flex items-center gap-[15px] my-auto">
+         
+          <div className="self-stretch w-max flex items-center gap-2 my-auto">
             <a href="https://facebook.com" aria-label="Facebook">
               <img
-                src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/129a4d6ab1b16a966cf94da1230dc0aca7dafb02ea531a33500e8c5da0aa3c4e?placeholderIfAbsent=true"
+                src="/auth/icons/facebook.png"
                 alt="Facebook"
                 className="aspect-[1] object-contain w-6 self-stretch shrink-0 my-auto"
               />
             </a>
-            <div className="self-stretch flex w-[18px] shrink-0 h-[18px] my-auto" />
+            {/* <div className="self-stretch flex w-[18px] shrink-0 h-[18px] my-auto" /> */}
+            <a href="https://twitter.com" aria-label="Twitter">
+              <img
+                  src="/auth/icons/twitter.png"
+                alt="Twitter"
+                className="aspect-[1] object-contain w-6 self-stretch shrink-0 my-auto"
+              />
+            </a>
             <a href="https://instagram.com" aria-label="Instagram">
               <img
-                src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/dd2cb0f567847daa5183c10941054a302f01c8abd8f2c2cdf99285d85426d3e7?placeholderIfAbsent=true"
+                 src="/auth/icons/instagram.png"
                 alt="Instagram"
+                className="aspect-[1] object-contain w-6 self-stretch shrink-0 my-auto"
+              />
+            </a>
+            <a href="https://whatsApp.com" aria-label="whatsApp">
+            
+              <img
+                 src="/auth/icons/whatsapp.png"
+                alt="whatsapp"
                 className="aspect-[1] object-contain w-6 self-stretch shrink-0 my-auto"
               />
             </a>
             <a href="https://linkedin.com" aria-label="LinkedIn">
               <img
-                src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/396af78155833ffae05c9265f4ecb9c350bc8fe37abc19794e10e4f7616ac288?placeholderIfAbsent=true"
+                  src="/auth/icons/linkedin.png"
                 alt="LinkedIn"
-                className="aspect-[1] object-contain w-6 self-stretch shrink-0 my-auto"
-              />
-            </a>
-            <a href="https://youtube.com" aria-label="YouTube">
-              <img
-                src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/97703e9ca46441f603c9df9faae04e63f5726fe984fb020611e06079db3e93b7?placeholderIfAbsent=true"
-                alt="YouTube"
                 className="aspect-[1] object-contain w-6 self-stretch shrink-0 my-auto"
               />
             </a>
@@ -165,4 +177,6 @@ export function Footer() {
       </div>
     </footer>
   );
-}
+};
+
+export default AppFooter;

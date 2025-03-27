@@ -25,9 +25,9 @@ const ContactForm: React.FC = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle form submission logic here
+    
     console.log("Form submitted:", formData);
-    // Reset form after submission
+    
     setFormData({ name: "", email: "", message: "" });
   };
 
@@ -102,7 +102,7 @@ const ContactForm: React.FC = () => {
         >
           <div className="self-stretch my-auto">Send Request</div>
           <img
-            src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/e23ec66c24a3196a8cf00863a59049e919c01932ddcadf2798862415a49633a6?placeholderIfAbsent=true"
+             src="/auth/send.PNG"
             alt="Send icon"
             className="aspect-[1] object-contain w-6 self-stretch shrink-0 my-auto"
           />

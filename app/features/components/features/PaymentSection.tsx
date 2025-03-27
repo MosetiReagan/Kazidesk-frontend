@@ -4,7 +4,7 @@ const PaymentSection: React.FC = () => {
   return (
     <section className="bg-white flex w-full flex-col overflow-hidden items-stretch pt-[137px] pb-[84px] max-md:max-w-full max-md:pt-[100px]">
       <div className="flex w-[604px] max-w-full flex-col items-stretch ml-[97px] max-md:ml-5">
-        <h2 className="text-[#b3443d] text-[64px] font-normal leading-[1.2] max-md:text-[40px]">
+        <h2 className="text-[#b3443d] text-[64px] title-font font-normal leading-[1.2] max-md:text-[40px]">
           Pay <span className="text-[rgba(79,25,25,1)]">on-the-go</span>
         </h2>
         <p className="text-[#4F1919] text-xl font-medium leading-7 mt-[41px] max-md:max-w-full max-md:mt-10">
@@ -13,13 +13,13 @@ const PaymentSection: React.FC = () => {
         </p>
       </div>
       <img
-        src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/973afb726c04963a8855f2ea7aece28198ae47d0b9a5356a53c5a24a69670d9e?placeholderIfAbsent=true"
+      src="/auth/features/payonthego.jpg"  
         alt="Mobile Payment"
         className="aspect-[2.27] object-contain w-full mt-[102px] max-md:max-w-full max-md:mt-10"
       />
       <div className="self-center flex items-center gap-[40px_64px] flex-wrap mt-[100px] max-md:max-w-full max-md:mt-10">
-        <div className="text-[#B3443D] text-5xl font-normal leading-[58px] self-stretch w-[453px] my-auto max-md:max-w-full max-md:text-[40px] max-md:leading-[54px]">
-          <span className="text-[rgba(79,25,25,1)]">
+        <div className="text-[#B3443D] title-font text-5xl font-normal leading-[58px] self-stretch w-[453px] my-auto max-md:max-w-full max-md:text-[40px] max-md:leading-[54px]">
+          <span className="  text-[rgba(79,25,25,1)]">
             Faster, smoother Business Intergrations:
           </span>{" "}
           Kazidesk integrates Apple Pay and Google Pay

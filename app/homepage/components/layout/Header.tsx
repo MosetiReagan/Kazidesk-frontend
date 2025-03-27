@@ -10,7 +10,7 @@ export function Header() {
         className="self-stretch flex items-stretch gap-2 text-xl text-white whitespace-nowrap text-center leading-[1.1] w-[119px] my-auto"
       >
         <img
-          src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/51bf71d70635b88c0b3f1168c45a06a16cdd3b453f0dbcddf7b4e9dd07b6d5ed?placeholderIfAbsent=true"
+          src="/auth/icons/logo.png"
           alt="Kazidesk Logo"
           className="aspect-[1] object-contain w-[25px] shrink-0"
         />

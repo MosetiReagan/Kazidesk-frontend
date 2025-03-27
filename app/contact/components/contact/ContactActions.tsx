@@ -8,7 +8,7 @@ const ContactActions: React.FC = () => {
         aria-label="Make a call"
       >
         <img
-          src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/662f1211934d459a9d2924a22702c11f5fc987b8701e4e4405a9e7ee7eaac75f?placeholderIfAbsent=true"
+          src="/auth/telephone.PNG"
           alt="Phone icon"
           className="aspect-[1] object-contain w-6 self-stretch shrink-0 my-auto"
         />
@@ -19,7 +19,7 @@ const ContactActions: React.FC = () => {
         aria-label="Contact via WhatsApp"
       >
         <img
-          src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/9975c39d586e317c5f1aa4e3aa985399ec1c4956702cb9437e6c03d16d73916b?placeholderIfAbsent=true"
+          src="/auth/whatsapp-contact.PNG"
           alt="WhatsApp icon"
           className="aspect-[1] object-contain w-6 self-stretch my-auto"
         />

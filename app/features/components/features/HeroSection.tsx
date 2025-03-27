@@ -3,20 +3,20 @@ import React from "react";
 const HeroSection: React.FC = () => {
   return (
     <section className="self-stretch flex flex-col items-center mt-[53px] max-md:mt-10">
-      <h1 className="self-stretch w-[910px] max-w-full gap-2.5 text-[64px] text-white font-normal text-center leading-[77px] p-2.5 max-md:max-w-full max-md:text-[40px] max-md:leading-[53px]">
+      <h1 className="self-stretch w-[910px] title-font max-w-full gap-2.5 text-[64px] text-white font-normal text-center leading-[77px] p-2.5 max-md:max-w-full max-md:text-[40px] max-md:leading-[53px]">
         Manage your Business{" "}
         <span className="text-[rgba(179,68,61,1)]">anywhere, hassle-free</span>
       </h1>
       <div className="z-10 flex mt-[-66px] w-[882px] max-w-full flex-col items-stretch justify-center p-2.5">
         <img
-          src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/fbdf25fa6e0c64fd9cb2abccf6a0f1fcd723d6e5ff5f3b6eb73495b7e34abe26?placeholderIfAbsent=true"
+           src="/auth/homepage/tablet.PNG"
           alt="Business Management Dashboard"
           className="aspect-[1.11] object-contain w-full max-md:max-w-full"
         />
       </div>
       <div className="flex w-[890px] max-w-full flex-col items-stretch font-normal text-center">
         <div className="flex w-full flex-col items-stretch text-white max-md:max-w-full">
-          <h2 className="text-[64px] leading-[1.2] max-md:max-w-full max-md:text-[40px]">
+          <h2 className="text-[64px] title-font leading-[1.2] max-md:max-w-full max-md:text-[40px]">
             Allocate Tasks
           </h2>
           <p className="text-xl leading-7 self-center w-[605px] mt-[22px] max-md:max-w-full">

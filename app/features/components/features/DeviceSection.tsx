@@ -10,12 +10,12 @@ const DeviceSection: React.FC = () => {
         <div className="flex w-[718px] max-w-full flex-col items-stretch mr-[83px] max-md:mr-2.5">
           <div className="flex w-full flex-col items-stretch justify-center p-2.5 max-md:max-w-full">
             <img
-              src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/1493b6c715feac92cf5c066eef945496ca1a363e34e5fcbb803fe65863bc95ea?placeholderIfAbsent=true"
+              src="/auth/features/managing.jpg" 
               alt="Device Management"
               className="aspect-[1.98] object-contain w-full rounded-[15px] max-md:max-w-full"
             />
           </div>
-          <h2 className="w-[662px] max-w-full gap-2.5 text-5xl text-[#B3443D] font-normal text-right leading-[58px] mt-1.5 p-2.5 max-md:max-w-full max-md:text-[40px] max-md:leading-[54px]">
+          <h2 className="w-[662px] max-w-full gap-2.5 title-font text-5xl text-[#B3443D] font-normal text-right leading-[58px] mt-1.5 p-2.5 max-md:max-w-full max-md:text-[40px] max-md:leading-[54px]">
             Managing made effortless with the devices you carry daily
           </h2>
         </div>
@@ -65,7 +65,7 @@ const DeviceSection: React.FC = () => {
             onClick={() => setIsTabletOpen(!isTabletOpen)}
           >
             <img
-              src="https://cdn.builder.io/api/v1/image/assets/6b9bdd25501f4294a546ad1bc1b50c45/14f0a564b1f7ea786651d89fc6e9c810fae2d781ac31c64aae3c3cb5d04cf8b2?placeholderIfAbsent=true"
+              src="/auth/features/tablet.jpg" 
               alt="Tablet/Computer Icon"
               className="aspect-[1] object-contain w-6 self-stretch shrink-0 my-auto"
             />
