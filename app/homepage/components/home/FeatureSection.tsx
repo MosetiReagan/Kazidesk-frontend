@@ -1,6 +1,5 @@
 import React from "react";
 import { Button } from "../ui/button";
-import Link from "next/link";
 
 interface FeatureSectionProps {
   title: React.ReactNode;
@@ -33,7 +32,7 @@ export function FeatureSection({
            {/* <Link href="/sign-up"> */}
             {/* <button className="bg-black w-max py-2 px-5 shadow-lg" >{buttonText1}</button> */}
             {/* </Link> */}
-            <Button variant="red">{buttonText1}</Button>
+            <Button className="bg-[#B3443D] text-white hover:bg-[#8a332d]">{buttonText1}</Button>
             <Button variant="secondary">{buttonText2}</Button>
 
           </div>

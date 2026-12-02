@@ -3,7 +3,6 @@ import { Hero } from "../components/home/Hero";
 import { FeatureSection } from "../components/home/FeatureSection";
 import { TestimonialSection } from "../components/home/TestimonialSection";
 import { CallToAction } from "../components/home/CallToAction";
-import { Footer } from "../components/layout/Footer";
 import AppFooter from "@/components/shared/AppFooter";
 
 const Index = () => {

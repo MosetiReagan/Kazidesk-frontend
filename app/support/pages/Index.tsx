@@ -1,4 +1,4 @@
-import { SupportWidget } from "@/components/support/SupportWidget";
+import { SupportWidget } from "../components/support/SupportWidget";
 
 const Index = () => {
   return (
