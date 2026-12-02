@@ -48,11 +48,11 @@ const DeviceSection: React.FC = () => {
                     Android:
                   </div>
                   <div className="text-[#4F1919] text-base leading-7 mt-[22px] max-md:max-w-full">
-                    Open the Play Store, search "KaziDesk" in the top bar, and
-                    tap the app when it pops up. Hit "Install" to download it,
-                    then tap "Open" once it's done—or find the icon on your home
+                    Open the Play Store, search &quot;KaziDesk&quot; in the top bar, and
+                    tap the app when it pops up. Hit &quot;Install&quot; to download it,
+                    then tap &quot;Open&quot; once it&apos;s done—or find the icon on your home
                     screen. Sign in with your email and password (or sign up if
-                    you're new), and you're set to start organizing tasks,
+                    you&apos;re new), and you&apos;re set to start organizing tasks,
                     chatting with your team, and managing files right from your
                     phone
                   </div>
@@ -77,7 +77,7 @@ const DeviceSection: React.FC = () => {
                 Desktop & Tablet:
               </div>
               <div className="text-[#4F1919] text-base leading-7 mt-[22px] max-md:max-w-full">
-                Visit our website at kazidesk.com and click "Sign In" in the top
+                Visit our website at kazidesk.com and click &quot;Sign In&quot; in the top
                 right corner. Enter your email and password to access your
                 account. For tablets, you can also download our app from the App
                 Store or Google Play Store for a more optimized experience.

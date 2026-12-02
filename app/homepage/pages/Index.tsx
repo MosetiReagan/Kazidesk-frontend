@@ -22,11 +22,11 @@ const Index = () => {
         }
         description={
           <>
-            Boost your team's productivity with KaziDesk's advanced suite of
+            Boost your team&apos;s productivity with KaziDesk&apos;s advanced suite of
             business tools. Manage projects, schedule Zoom meetings, track
             assets, and streamline recruitment processes seamlessly. KaziDesk is
             designed to enhance collaboration and drive efficiency across all
-            levels of your organization. Elevate your team's performance today
+            levels of your organization. Elevate your team&apos;s performance today
           </>
         }
         buttonText1="Explore Features"

@@ -34,7 +34,7 @@ const Index = () => {
                 found its place among the top 1000 largest growing companies in
                 Europe as ranked by Financial Times (FT) and compiled in
                 collaboration with data provider Statista. It placed 75. on the
-                FT1000 list, showing some of Europe's rapidly expanding
+                FT1000 list, showing some of Europe&apos;s rapidly expanding
                 businesses, many of which are now global industry leaders.
                 <br />
                 <br />
@@ -54,25 +54,25 @@ const Index = () => {
                 <br />
                 <br />
                 &quot;Saaly Temirkanov, Executive Director of Jeton, expressed
-                gratitude for the company's inclusion on this esteemed list,
-                emphasising the team's commitment, hard work, and varied
+                gratitude for the company&apos;s inclusion on this esteemed list,
+                emphasising the team&apos;s commitment, hard work, and varied
                 expertise. &quot;We are excited about our recent achievement and
                 the opportunities it presents for our future,&quot; he remarked.
                 &quot;This acknowledgment also underscores the unwavering
                 support and confidence of our partners in our capacity to
                 pioneer new ventures and deliver exceptional results on a daily
-                basis.&quot; Temirkanov's sentiments echo Jeton's remarkable
+                basis.&quot; Temirkanov&apos;s sentiments echo Jeton&apos;s remarkable
                 growth trajectory, evidenced by staggering revenue figures.
                 Comparing revenue from 2019, which stood at £1,155,946, to 2022,
                 where it soared to £25,132,227, reflects an extraordinary
-                percentage increase, highlighting the company's resilience and
+                percentage increase, highlighting the company&apos;s resilience and
                 strategic acumen in navigating dynamic market conditions.&quot;
                 <br />
                 <br />
-                The eighth annual edition of the FT Europe's Fastest Growing
+                The eighth annual edition of the FT Europe&apos;s Fastest Growing
                 Companies, associated with Statista, is published in the FT and
                 on FT.com in March 2024. Regarded as one of the entrepreneurial
-                world's most valued league tables, it ranks the 1,000 European
+                world&apos;s most valued league tables, it ranks the 1,000 European
                 companies with the most substantial revenue growth across 31
                 European territories.
               </>

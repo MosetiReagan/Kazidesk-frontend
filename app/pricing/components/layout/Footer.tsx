@@ -22,7 +22,7 @@ const AppFooter: React.FC = () => {
               </div>
             </div>
             <div className="self-stretch flex-1 shrink basis-[0%] w-full gap-2.5  leading-6 p-2.5">
-              At KaziDesk, we don't just organize tasks—we unlock productivity.
+              At KaziDesk, we don&apos;t just organize tasks—we unlock productivity.
               With simplicity, collaboration, and efficiency at our core, we
               deliver a workspace solution that streamlines workflows, connects
               teams, and paves the way for a smoother, smarter workday for

@@ -17,7 +17,7 @@ const InterestOptions: React.FC = () => {
   return (
     <div className="flex w-full flex-col mt-9 max-md:max-w-full">
       <div className="self-stretch gap-2.5 text-2xl text-black p-2.5 font-medium">
-        I'm Interested in...
+        I&apos;m Interested in...
       </div>
       <div className="flex w-[1076px] max-w-full items-stretch gap-5 text-xl text-[#4F1919] flex-wrap justify-between mt-[17px] rounded-[10px]">
         {options.map((option) => (

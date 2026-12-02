@@ -107,7 +107,7 @@ export const LoginForm = () => {
 
         <div className="self-center text-base text-center mt-[58px] p-2.5 max-md:mt-10">
           <span className="font-medium text-[#4f1919]">
-            Don't have an account?{" "}
+            Don&apos;t have an account?{" "}
           </span>
           <button
             type="button"

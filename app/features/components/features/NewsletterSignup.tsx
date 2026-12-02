@@ -47,7 +47,7 @@ const NewsletterSignup: React.FC = () => {
 
       {isSuccess ? (
         <div className="bg-green-50 text-green-800 p-4 rounded-md mb-4">
-          Thank you for subscribing! You'll receive our next newsletter soon.
+          Thank you for subscribing! You&apos;ll receive our next newsletter soon.
         </div>
       ) : (
         <form onSubmit={handleSubmit} className="space-y-4">

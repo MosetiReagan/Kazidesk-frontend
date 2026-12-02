@@ -15,7 +15,7 @@ const Index: React.FC = () => {
           id="contact-heading"
           className="self-stretch title-font gap-2.5 text-[64px] text-[#B3443D] font-normal leading-[1.2] mt-[30px] p-2.5 max-md:text-[40px]"
         >
-          Let's talk
+          Let&apos;s talk
         </h1>
 
         <ContactActions />
