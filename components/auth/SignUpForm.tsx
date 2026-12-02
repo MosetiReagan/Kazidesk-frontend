@@ -34,8 +34,7 @@ export const SignUpForm = () => {
     },
   });
 
-  const onSubmit = (data: SignUpFormData) => {
-    console.log(data);
+  const onSubmit = () => {
     // Handle form submission
   };
 

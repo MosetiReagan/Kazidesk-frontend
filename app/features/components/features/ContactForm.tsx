@@ -29,10 +29,9 @@ const ContactForm: React.FC = () => {
     },
   });
 
-  const onSubmit = async (data: FormValues) => {
+  const onSubmit = async () => {
     // Simulate API call
     await new Promise((resolve) => setTimeout(resolve, 1000));
-    console.log("Form submitted:", data);
     reset();
     alert("Thank you for your message! We'll get back to you soon.");
   };

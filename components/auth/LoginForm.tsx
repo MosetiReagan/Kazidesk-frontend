@@ -49,17 +49,13 @@ export const LoginForm = () => {
       // Simulate API call with timeout
       await new Promise(resolve => setTimeout(resolve, 1000));
       
-      // Handle login logic here
-      console.log("Login successful with:", { email, password });
-      
       // Reset form after successful submission
       setEmail("");
       setPassword("");
       setErrors({});
       
       
-    } catch (error) {
-      console.error("Login failed:", error);
+    } catch {
       setErrors({ password: "Invalid email or password" });
     } finally {
       setIsSubmitting(false);

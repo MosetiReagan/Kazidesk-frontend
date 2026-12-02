@@ -35,7 +35,7 @@ export function ForgotPasswordForm() {
     },
   });
 
-  const onSubmit = async (data: FormValues) => {
+  const onSubmit = async () => {
     setIsLoading(true);
 
     try {
@@ -47,8 +47,6 @@ export function ForgotPasswordForm() {
         description: "Please check your inbox for password reset instructions",
       });
 
-      // In a real app, you would call your API here
-      console.log("Password reset requested for:", data.email);
     } catch (error) {
       toast.error("Failed to send reset link", {
         description: "Please try again later",
